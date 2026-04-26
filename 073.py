@@ -1,0 +1,17 @@
+t1 = ('São Paulo', 'Coritiba', 'Corinthians', 'Atletico-MG', 'Ceará-SC', 'Avaí', 'Cuiabá', 'Bragantino', 'Juventude',
+'Flamengo', 'Atlétigo-GO', 'Santos', 'Fluminense', 'Palmeiras', 'Fortaleza', 'América-MG', 'Botafogo', 'Internacional',
+'Goiás', 'Athletico-PR')
+print('\033[1;33mVeja abaixo a lista dos 20 primeiros colocados da tabela do campeonato brasileiro de futebol:\033[m')
+print(t1)
+print('\033[1;36m-=\033[m' * 80)
+print(f'Os 5 primeiros colocados da tabela do campeonato, são os times: ')
+print(t1[:5])
+print('\033[1;36m-=\033[m' * 40)
+print(f'Os 4 últimos colocados da tabela do campeonato, são os times: ')
+print(t1[-4:])
+print('\033[1;36m-=\033[m' * 40)
+print('Em ordem alfabetica...')
+print(sorted(t1))
+print('\033[1;36m-=\033[m' * 80)
+print(f'O Flamengo está na {len(t1[9]) + 2} posição')
+print(pos('A').t1)

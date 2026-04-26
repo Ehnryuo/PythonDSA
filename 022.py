@@ -1,0 +1,6 @@
+nome = str(input('Qual o seu nome completo? : ')).strip()
+print(nome.upper())
+print(nome.lower())
+dividido = nome.split()
+print(len(dividido[0]))
+print(len(nome) - (nome.count(' ')))
